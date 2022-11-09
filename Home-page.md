@@ -1,6 +1,6 @@
 # Wiki
 
-## [Scripts](https://github.com/witosh/learn-by-examples/wiki/Przydatne-Skrypty)
+## [Scripts](https://github.com/witosh/cheat-sheets/wiki/Scripts)
 
 ## [Spring Security - tips](https://github.com/witosh/learn-by-examples/wiki/Spring-Security---tips)
 
