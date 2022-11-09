@@ -2,7 +2,7 @@
 
 ## [Scripts](https://github.com/witosh/cheat-sheets/wiki/Scripts)
 
-## [Spring Security - tips](https://github.com/witosh/learn-by-examples/wiki/Spring-Security---tips)
+## [Spring Security](https://github.com/witosh/cheat-sheets/wiki/Spring-Security)
 
 ## [DevOps](https://github.com/witosh/learn-by-examples/wiki/DevOps)
 
