@@ -15,8 +15,8 @@ server.ssl.key-store-password=12345
 ```
 
 # JSON Web Token Toolkit
-Lets you read the content of a full JWT (not just individual sections), scan for weaknesses, test for known exploits, modify the content and resign the token if you know the secret
+Lets you read the content of a full JWT (not just individual sections), scan for weaknesses, test for known exploits, modify the content and resign the token if you know the secret:
+
 [jwt_tool_github](https://github.com/ticarpi/jwt_tool)
 
-# What is a jwt Json Web Token
-[what is a jwt json web token](https://zerodayhacker.com/what-is-a-jwt-json-web-token/)
+# [What is a jwt Json Web Token](https://zerodayhacker.com/what-is-a-jwt-json-web-token/)
