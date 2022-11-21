@@ -10,6 +10,8 @@
 
 ## [AWS Cloud -  certification path](https://acloudguru.com/blog/engineering/which-aws-certification-should-i-take#h-are-aws-certifications-worth-it-in-2022)
 
+## [Software architecture](https://github.com/witosh/cheat-sheets/wiki/Software-architecture)
+
 ## Plugin Eclipse
 - sonarlint  
 - more unit 
