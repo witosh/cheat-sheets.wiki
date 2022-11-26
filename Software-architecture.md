@@ -2,6 +2,11 @@
 ## [Hexagonal architecture pattern - port & adapters pattern](https://www.jcommerce.pl/jpro/artykuly/porty-i-adaptery-w-praktyce)
 ## [Pattern: Database per service](https://microservices.io/patterns/data/database-per-service.html)
 
+Solution types:
+1. Private-tables-per-service
+2. Schema-per-service
+3. Database-server-per-service
+
 The benefits:
 - ensure that the services are loosely coupled (changes to one service’s database does not impact any other service),
 - each service can use the type of database that is best suited to its needs (e.g. service that does text searches could use ElasticSearch).
