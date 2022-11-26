@@ -12,6 +12,9 @@
 
 ## [Software architecture](https://github.com/witosh/cheat-sheets/wiki/Software-architecture)
 
+## Useful page in software development
+- [Code Review Stack Exchange is a question and answer site for peer programmer code reviews.](https://codereview.stackexchange.com/)
+
 ## Plugin Eclipse
 - sonarlint  
 - more unit 
