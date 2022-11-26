@@ -67,4 +67,4 @@ The benefits:
 The drawback:
 - queries would result in inefficient, in-memory joins of large datasets.
 
-# [Pattern: Audit logging](Pattern: Audit logging)
+# [Pattern: Audit logging](https://microservices.io/patterns/observability/audit-logging)
