@@ -30,3 +30,18 @@ The drawbacks:
 - development time coupling (coordinate schema changes with the developers of other services)
 - runtime coupling (e.g. running CustomerService transaction holds a lock on the ORDER table then the OrderService will be blocked)
 - single database might not satisfy the data storage and access requirements of all services.
+
+## [Pattern: Saga](https://microservices.io/patterns/data/saga.html)
+
+A saga is a sequence of local transactions. There are two ways of coordination sagas:
+- Choreography (local transaction trigger another local transactions)
+- Orchestration (an orchestrator (object) manage another local transactions)
+
+The benefist:
+- enables an application to maintain data consistency across multiple services without using distributed transactions
+
+The drawback:
+- the programming model is more complex
+
+Issues to address:
+- synchronous client request to ansynchronouse saga flow, how to determine outcome for client (3 options)
