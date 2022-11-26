@@ -14,6 +14,7 @@
 
 ## Useful page in software development
 - [Code Review Stack Exchange is a question and answer site for peer programmer code reviews.](https://codereview.stackexchange.com/)
+- [Information Security Stack Exchange is a question and answer site for information security professionals](https://security.stackexchange.com/)
 
 ## Plugin Eclipse
 - sonarlint  
