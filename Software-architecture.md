@@ -57,3 +57,14 @@ The drawback:
 - increased complexity,
 - potential code duplication
 - aplication lag/eventually consistent views
+
+## [Pattern: Api Composition](https://microservices.io/patterns/data/api-composition.html)
+How to implement queries in a microservice architecture? Solve the same problem as in CQRS.
+
+The benefits:
+- simple way to query data i
+
+The drawback:
+- queries would result in inefficient, in-memory joins of large datasets.
+
+# [Pattern: Audit logging](Pattern: Audit logging)
