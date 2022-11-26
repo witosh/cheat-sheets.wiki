@@ -2,15 +2,26 @@
 ## [Hexagonal architecture pattern - port & adapters pattern](https://www.jcommerce.pl/jpro/artykuly/porty-i-adaptery-w-praktyce)
 ## [Pattern: Database per service](https://microservices.io/patterns/data/database-per-service.html)
 
-Advantages:
+The benefits:
 - ensure that the services are loosely coupled (changes to one service’s database does not impact any other service),
 - each service can use the type of database that is best suited to its needs (e.g. service that does text searches could use ElasticSearch).
 
-Disadvantages: 
+The drawbacks: 
 - implementing business transactions that span multiple services is not straightforward (Distributed transactions are best avoided because of the **CAP theorem**),
 - implementing queries that join data that is now in multiple databases is challenging,
 - complexity of managing multiple SQL and NoSQL databases.
 
-Avoid cons:
+Avoid the drawbacks:
 - implementing transactions that span services - use the [Saga pattern](https://microservices.io/patterns/data/saga.html),
 - Implementing queries that span services: [API Composition](https://microservices.io/patterns/data/api-composition.html), [Command Query Responsibility Segregation (CQRS)](https://microservices.io/patterns/data/cqrs.html)
+
+## [Pattern: Shared database](https://microservices.io/patterns/data/shared-database.html)
+
+The benefits:
+- a developer uses familiar and straightforward ACID transactions to enforce data consistency,
+- s single database is simpler to operate.
+
+The drawbacks:
+- development time coupling (coordinate schema changes with the developers of other services)
+- runtime coupling (e.g. running CustomerService transaction holds a lock on the ORDER table then the OrderService will be blocked)
+- single database might not satisfy the data storage and access requirements of all services.
