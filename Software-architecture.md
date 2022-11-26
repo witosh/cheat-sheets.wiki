@@ -44,3 +44,16 @@ The drawback:
 
 Issues to address:
 - synchronous client request to ansynchronouse saga flow, how to determine outcome for client (3 options)
+
+## [Pattern: Command Query Responsibility Segregation (CQRS)](Pattern: Command Query Responsibility Segregation (CQRS)
+How to implement a query that retrieves data from multiple services in a microservice architecture? See: Pattern: Database per service
+
+The benefits:
+- supports multiple denormalized views that are scalable and performan
+- improved separation of concerns
+- necessary in an event sourced architecture
+
+The drawback:
+- increased complexity,
+- potential code duplication
+- aplication lag/eventually consistent views
