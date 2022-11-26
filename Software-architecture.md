@@ -45,7 +45,7 @@ The drawback:
 Issues to address:
 - synchronous client request to ansynchronouse saga flow, how to determine outcome for client (3 options)
 
-## [Pattern: Command Query Responsibility Segregation (CQRS)](Pattern: Command Query Responsibility Segregation (CQRS)
+## [Pattern: Command Query Responsibility Segregation (CQRS)](Pattern: Command Query Responsibility Segregation (CQRS))
 How to implement a query that retrieves data from multiple services in a microservice architecture? See: Pattern: Database per service
 
 The benefits:
