@@ -22,6 +22,7 @@
 
 ## Useful tutorial
 - [Oracle database tutorial](https://www.oracletutorial.com/oracle-administration/)
+- [Simple Kafka tutorial](https://medium.com/lydtech-consulting/kafka-consume-produce-spring-boot-demo-e28fbe996b2a)
 
 ## Plugin Eclipse
 - sonarlint  
