@@ -20,6 +20,9 @@
 ## Usefull blogs about development:
 - [Bdabek about java related stuff](https://www.bdabek.pl/)
 
+## Useful tutorial
+- [Oracle database tutorial](https://www.oracletutorial.com/oracle-administration/)
+
 ## Plugin Eclipse
 - sonarlint  
 - more unit 
