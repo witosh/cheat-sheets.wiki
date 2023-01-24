@@ -29,6 +29,9 @@
 ## Courses:
 [Courses - amigoscode](https://amigoscode.com/courses)
 
+## Libraries
+[Java bean mappings, the easy way!](https://mapstruct.org/)
+
 ## Plugin Eclipse
 - sonarlint  
 - more unit 
