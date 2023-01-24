@@ -26,6 +26,9 @@
 - [Blog - Softwareskills](https://softwareskill.pl/)
 - [Blog - awesomesoftwareengineer](https://blog.awesomesoftwareengineer.com/)
 
+## Courses:
+[Courses - amigoscode](https://amigoscode.com/courses)
+
 ## Plugin Eclipse
 - sonarlint  
 - more unit 
