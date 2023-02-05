@@ -17,3 +17,5 @@ sudo systemctl restart docker
 ```
 
 # [Blog docker, kuernetes](https://wkontenerach.pl/blog/)
+
+# [Deploying an application on kubernetes from a to z](https://www.weave.works/blog/deploying-an-application-on-kubernetes-from-a-to-z)
