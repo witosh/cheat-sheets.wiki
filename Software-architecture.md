@@ -69,4 +69,5 @@ The drawback:
 
 ## [Pattern: Audit logging](https://microservices.io/patterns/observability/audit-logging)
 
+# Blogs and articles
 ## [Top 30 system design interview questions and problems for programmers](https://medium.com/javarevisited/top-30-system-design-interview-questions-and-problems-for-programmers-417e89eadd67)
