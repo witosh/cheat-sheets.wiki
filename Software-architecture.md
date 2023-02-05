@@ -71,3 +71,4 @@ The drawback:
 
 # Blogs and articles
 ## [Top 30 system design interview questions and problems for programmers](https://medium.com/javarevisited/top-30-system-design-interview-questions-and-problems-for-programmers-417e89eadd67)
+## [10 common software architectural patterns in a nutshell](https://towardsdatascience.com/10-common-software-architectural-patterns-in-a-nutshell-a0b47a1e9013)
