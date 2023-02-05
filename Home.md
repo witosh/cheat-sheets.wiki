@@ -19,6 +19,7 @@
 
 ## Usefull blogs about development:
 - [Bdabek about java related stuff](https://www.bdabek.pl/)
+- [Tanzu](https://tanzu.vmware.com/developer/)
 
 ## Useful tutorial
 - [Oracle database tutorial](https://www.oracletutorial.com/oracle-administration/)
