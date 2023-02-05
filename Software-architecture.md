@@ -73,3 +73,4 @@ The drawback:
 ## [Top 30 system design interview questions and problems for programmers](https://medium.com/javarevisited/top-30-system-design-interview-questions-and-problems-for-programmers-417e89eadd67)
 ## [10 common software architectural patterns in a nutshell](https://towardsdatascience.com/10-common-software-architectural-patterns-in-a-nutshell-a0b47a1e9013)
 ## [Event driven microservices using spring cloud stream and web sockets](https://medium.com/codex/event-driven-microservices-using-spring-cloud-stream-and-web-sockets-ee7c8921aa4f)
+## [Architektura hexagonalna - badek blog](https://www.bdabek.pl/architektura-hexagonalna/)
