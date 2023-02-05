@@ -68,3 +68,5 @@ The drawback:
 - queries would result in inefficient, in-memory joins of large datasets.
 
 ## [Pattern: Audit logging](https://microservices.io/patterns/observability/audit-logging)
+
+## [Top 30 system design interview questions and problems for programmers](https://medium.com/javarevisited/top-30-system-design-interview-questions-and-problems-for-programmers-417e89eadd67)
