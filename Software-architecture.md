@@ -75,3 +75,4 @@ The drawback:
 ## [Event driven microservices using spring cloud stream and web sockets](https://medium.com/codex/event-driven-microservices-using-spring-cloud-stream-and-web-sockets-ee7c8921aa4f)
 ## [Architektura hexagonalna - badek blog](https://www.bdabek.pl/architektura-hexagonalna/)
 ## [Reactive architecture with spring boot](https://reflectoring.io/reactive-architecture-with-spring-boot/)
+## [System design interview basics difference between api gateway and load balancer](https://levelup.gitconnected.com/system-design-interview-basics-difference-between-api-gateway-and-load-balancer-60260b568121)
