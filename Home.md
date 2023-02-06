@@ -26,6 +26,7 @@
 - [Simple Kafka tutorial](https://medium.com/lydtech-consulting/kafka-consume-produce-spring-boot-demo-e28fbe996b2a)
 - [Blog - Softwareskills](https://softwareskill.pl/)
 - [Blog - awesomesoftwareengineer](https://blog.awesomesoftwareengineer.com/)
+- [Handbook - Apache Kafka](https://www.freecodecamp.org/news/apache-kafka-handbook/#event-streaming-and-event-driven-architectures)
 
 ## Courses:
 [Courses - amigoscode](https://amigoscode.com/courses)
