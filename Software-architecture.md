@@ -74,3 +74,4 @@ The drawback:
 ## [10 common software architectural patterns in a nutshell](https://towardsdatascience.com/10-common-software-architectural-patterns-in-a-nutshell-a0b47a1e9013)
 ## [Event driven microservices using spring cloud stream and web sockets](https://medium.com/codex/event-driven-microservices-using-spring-cloud-stream-and-web-sockets-ee7c8921aa4f)
 ## [Architektura hexagonalna - badek blog](https://www.bdabek.pl/architektura-hexagonalna/)
+## [Reactive architecture with spring boot](https://reflectoring.io/reactive-architecture-with-spring-boot/)
