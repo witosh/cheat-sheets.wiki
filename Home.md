@@ -35,6 +35,9 @@
 ## Libraries
 [Java bean mappings, the easy way!](https://mapstruct.org/)
 
+## Github projects
+[docker-elk](https://github.com/deviantony/docker-elk)
+
 ## Plugin Eclipse
 - sonarlint  
 - more unit 
