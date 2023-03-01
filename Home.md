@@ -7,6 +7,7 @@
 ## [DevOps](https://github.com/witosh/cheat-sheets/wiki/DevOps)
 
 ## [Baza-danych-SQL](https://github.com/witosh/learn-by-examples/wiki/Baza-danych-SQL)
+* [Plugin to unwrapp pl sql packages](https://github.com/Trivadis/plsql-unwrapper-sqldev)
 
 ## [AWS Cloud -  certification path](https://acloudguru.com/blog/engineering/which-aws-certification-should-i-take#h-are-aws-certifications-worth-it-in-2022)
 
