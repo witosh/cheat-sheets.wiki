@@ -18,6 +18,9 @@
 *  [Information Security Stack Exchange is a question and answer site for information security professionals](https://security.stackexchange.com/)* * 
 * [Software definitions](https://www.techtarget.com/)
 
+## Articles
+- [Memory profiling in java](https://medium.com/@fullstacktips/memory-profiling-in-java-1b12ab099864)
+
 ## Usefull blogs about development:
 - [Bdabek about java related stuff](https://www.bdabek.pl/)
 - [Tanzu](https://tanzu.vmware.com/developer/)
